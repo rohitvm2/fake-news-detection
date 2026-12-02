@@ -1,0 +1,10 @@
+Dataset
+
+The Fake News Detection project uses two CSV files:
+
+- "fake.csv" – Fake news articles
+- "true.csv" – Real news articles
+
+Dataset files are not included in this repository because of their large size.
+
+Download the dataset separately and upload both CSV files to your Google Colab environment before running the notebook.
